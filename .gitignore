@@ -77,3 +77,11 @@ logs/
 *.zip
 *.txt
 !requirements.txt
+
+data/
+
+checkpoints/
+runs/
+*.pyc
+.DS_Store" >> .gitignore
+explanations/
